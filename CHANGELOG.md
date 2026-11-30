@@ -1,5 +1,19 @@
 # Changelog
 
+## [4.12.0](https://github.com/rolehippie/traefik/compare/v4.11.5...v4.12.0) (2026-11-30)
+
+* automated readme update [skip ci] ([91490ad](https://github.com/rolehippie/traefik/commit/91490adccf9eea21111b74346f9d3f2f64159871))
+* automated release update [skip ci] ([7d63328](https://github.com/rolehippie/traefik/commit/7d633282dc0ae791eb6237db03b6a56a680f6f4b))
+
+### Dependencies
+
+* **minor:** update library/traefik docker tag to v3.8.0 ([#161](https://github.com/rolehippie/traefik/issues/161)) ([59dc263](https://github.com/rolehippie/traefik/commit/59dc263423375c905b377139c5e423cadfc0a075))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#162](https://github.com/rolehippie/traefik/issues/162)) ([0aca93d](https://github.com/rolehippie/traefik/commit/0aca93d062e715e4a2e297be169039a69b59481a))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#163](https://github.com/rolehippie/traefik/issues/163)) ([0a3e1ee](https://github.com/rolehippie/traefik/commit/0a3e1ee9efec2cb1ff35ccd1f8ad3b7acac1afbf))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#164](https://github.com/rolehippie/traefik/issues/164)) ([7d41017](https://github.com/rolehippie/traefik/commit/7d41017b39dc501fee143d000b45fd4e872358e4))
+* **mise:** update dependency prek to v0.5.11 ([#160](https://github.com/rolehippie/traefik/issues/160)) ([0ce8b1b](https://github.com/rolehippie/traefik/commit/0ce8b1b9fe30cae530fa5936dd006ed90b928552))
+* **mise:** update dependency prek to v0.5.12 ([#165](https://github.com/rolehippie/traefik/issues/165)) ([b625f1d](https://github.com/rolehippie/traefik/commit/b625f1de8d60258f2fa160a2744b8d766bf2a9f1))
+
 ## [4.11.5](https://github.com/rolehippie/traefik/compare/v4.11.4...v4.11.5) (2026-11-16)
 
 * automated readme update [skip ci] ([a34ba4b](https://github.com/rolehippie/traefik/commit/a34ba4b6168468e232efa8c44ec6eaf521ac7c17))
