@@ -2,7 +2,7 @@
 
 [tools]
 node = "26"
-prek = "0.5.12"
+prek = "0.6.0"
 uv = "0.12.10"
 
 "pipx:ansible-core" = { version = "2.22.1", uvx_args = "--with docker --with requests" }
