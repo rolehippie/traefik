@@ -965,7 +965,7 @@ Version of the Docker image
 #### Default value
 
 ```YAML
-traefik_version: v3.8.0
+traefik_version: v3.8.3
 ```
 
 ## Discovered Tags
